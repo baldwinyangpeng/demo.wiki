@@ -57,5 +57,14 @@ Stream API（内部迭代） 与 collection API 的区别
 
 collection主要是为了存储和访问数据，而Stream则主要用于描述对数据的计算。
 
+默认方法：
+
+default关键字
+
+其他思想：
+
+1、optional<T>
+2、匹配模式
+
 
 
