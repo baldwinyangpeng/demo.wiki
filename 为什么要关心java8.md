@@ -50,3 +50,12 @@ Lambda--匿名函数
 
 filterApple(inventoty,(Apple a) -> a.getweight()>150)
 
+
+流：
+
+Stream API（内部迭代） 与 collection API 的区别
+
+collection主要是为了存储和访问数据，而Stream则主要用于描述对数据的计算。
+
+
+
