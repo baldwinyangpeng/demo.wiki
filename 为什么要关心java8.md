@@ -46,4 +46,7 @@ Lambda--匿名函数
 
 2、Lambda--匿名函数
 
+从传递方法到Lambda
+
+filterApple(inventoty,(Apple a) -> a.getweight()>150)
 
