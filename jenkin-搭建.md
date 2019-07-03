@@ -2,9 +2,9 @@
 ## Jenkins安装配置管理
 * 添加yum仓库源
 
- wget https://pkg.jenkins.io/redhat-stable/jenkins.repo
+    wget https://pkg.jenkins.io/redhat-stable/jenkins.repo
 
- rpm --import https://pkg.jenkins.io/redhat-stable/jenkins.io.key
+    rpm --import https://pkg.jenkins.io/redhat-stable/jenkins.io.key
 
 * 保证系统Java版本为8.0或8.0以上
 
