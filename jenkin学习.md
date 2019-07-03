@@ -81,3 +81,12 @@
 
 　　4. steps{} 层用来添加我们具体需要调用的模块语句
 
+
+安装git
+
+yum install git curl -y
+
+git config --system http.sslVerify false
+
+
+
