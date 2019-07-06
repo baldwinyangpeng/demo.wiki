@@ -76,7 +76,6 @@ $ cat ~/.ssh/id_rsa.pub
 
 #### 6. 测试一下
 点开我们刚创建的项目，复制ssh的地址  
-<img src="images/gitindex.png" width="60%" height="60%" />
 
 添加个文件试试（我的项目叫test）
 ```bash
@@ -91,7 +90,6 @@ $ git push origin master
 ```
 
 去gitlab上看看  
-<img src="images/file.png" width="50%" height="50%"/>
 
 到这我们的gitlab就齐活啦！愉快的使用吧~
 
