@@ -51,22 +51,17 @@ $ sh start.sh
 
 #### 2. 设置管理员密码
 首先根据提示输入管理员密码，这个密码是管理员用户的密码。对应的用户名是root，用于以管理员身份登录Gitlab。  
-<img src="images/rootpass.png" width="50%" height="50%"/>
 
 #### 3. 创建账号
 设置好密码后去注册一个普通账号  
-<img src="images/register.png" width="50%" height="50%"/>
 
 #### 4. 创建项目
 注册成功后会跳到首页，我们创建一个项目，名字大家随意  
-<img src="images/create.png" width="50%" height="50%"/>
 
 #### 5. 添加ssh key
 项目建好了，我们加一个ssh key，以后本地pull/push就简单啦  
-<img src="images/addssh.png" width="70%" height="70%"/>
 
 首先去到添加ssh key的页面  
-<img src="images/sshkey.png" />
 
 然后拿到我们的sshkey 贴到框框里就行啦
 怎么拿到呢？看下面：
